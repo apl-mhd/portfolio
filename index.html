@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apel Mahmud | DevOps & Backend Portfolio</title>
+    <!-- Use Inter font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        scroll-behavior: smooth;
+      }
+
+      /* Custom scrollbar for a better feel */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #e5e7eb; /* Gray-200 */
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #9ca3af; /* Gray-400 */
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-100 text-gray-800">
+    <!-- Header Section -->
+    <header
+      id="home"
+      class="bg-gradient-to-r from-emerald-900 to-emerald-700 text-white py-16 md:py-24 text-center shadow-lg"
+    >
+      <div class="container mx-auto px-6">
+        <h1
+          class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-2"
+        >
+          Apel Mahmud
+        </h1>
+        <p class="text-lg sm:text-xl font-light mb-1 text-yellow-300">
+          DevOps & Backend Engineer
+        </p>
+        <div
+          class="flex flex-col md:flex-row justify-center items-center md:space-x-4 space-y-2 md:space-y-0 mt-4 text-gray-300 text-sm md:text-base"
+        >
+          <p>Email: apelmahmudcse01@gmail.com</p>
+          <span class="hidden md:inline-block">|</span>
+          <p>Phone: +8801710453438</p>
+          <span class="hidden md:inline-block">|</span>
+          <a
+            href="https://github.com/apl-mhd/"
+            target="_blank"
+            class="text-gray-300 hover:text-white transition-colors"
+            >GitHub</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md py-4">
+      <div class="container mx-auto px-6 flex justify-center items-center">
+        <!-- Nav links for desktop -->
+        <div class="hidden md:flex space-x-8">
+          <a
+            href="#about"
+            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            >About</a
+          >
+          <a
+            href="#education"
+            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            >Education</a
+          >
+          <a
+            href="#projects"
+            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#achievements"
+            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            >Achievements</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            >Contact</a
+          >
+        </div>
+
+        <!-- Hamburger menu for mobile -->
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg
+            class="w-6 h-6 text-gray-600"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white mt-4 mx-6 rounded-lg shadow-md py-4"
+      >
+        <a
+          href="#about"
+          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          >About</a
+        >
+        <a
+          href="#education"
+          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          >Education</a
+        >
+        <a
+          href="#projects"
+          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          >Projects</a
+        >
+        <a
+          href="#achievements"
+          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          >Achievements</a
+        >
+        <a
+          href="#contact"
+          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          >Contact</a
+        >
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 space-y-20">
+      <!-- About Section -->
+      <section
+        id="about"
+        class="bg-white p-8 md:p-12 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01]"
+      >
+        <h2 class="text-3xl font-bold text-center mb-6 text-emerald-900">
+          About Myself
+        </h2>
+        <p
+          class="text-center max-w-2xl mx-auto text-lg leading-relaxed text-gray-600"
+        >
+          Hello! My name is Apel Mahmud. I am a CSE graduate from United
+          International University and a tech-savvy individual who loves Python,
+          JavaScript, and cloud infrastructure. I enjoy solving problems and
+          building efficient, scalable solutions. I am passionate about DevOps,
+          automation, and backend web development.
+        </p>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+          Projects & Deployments
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Edu Hub Card -->
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
+          >
+            <div>
+              <h5 class="text-xl font-semibold mb-2 text-slate-800">Edu Hub</h5>
+              <p class="text-gray-600 mb-4">
+                A student management system. Dockerized this app and deployed on
+                AWS. Implemented CI/CD pipeline.
+              </p>
+              <p class="text-sm font-medium text-gray-500">
+                <strong>Tech Stack:</strong> Django, Vue.js
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 mt-6">
+              <a
+                href="http://3.89.205.102:3000"
+                target="_blank"
+                class="bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
+              >
+                AWS live link
+              </a>
+              <a
+                href="https://github.com/apl-mhd/edu-hub"
+                target="_blank"
+                class="bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
+              >
+                GitHub Repo
+              </a>
+            </div>
+          </div>
+
+          <!-- Problem Solving Card (New) -->
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
+          >
+            <div>
+              <h5 class="text-xl font-semibold mb-2 text-slate-800">
+                Problem Solving
+              </h5>
+              <p class="text-gray-600 mb-4">
+                A collection of problem-solving solutions in various programming
+                languages.
+              </p>
+              <p class="text-sm font-medium text-gray-500">
+                <strong>Tech Stack:</strong> Python, C++, Data Structures &
+                Algorithms
+              </p>
+            </div>
+            <a
+              href="https://github.com/apl-mhd/problemSolving/"
+              target="_blank"
+              class="mt-6 inline-block text-center bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300"
+            >
+              View GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section id="achievements">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+          Achievements
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- UIU Programming Contest Card -->
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
+          >
+            <img
+              src="./images/programming-contest.jpg"
+              alt="UIU Inter-University Programming Contest Award"
+              class="mx-auto rounded-lg mb-4 shadow-lg"
+            />
+            <h5 class="text-xl font-semibold mb-2 text-slate-800">
+              UIU Inter-University Programming Contest
+            </h5>
+            <p class="text-gray-600">
+              Secured 4th place among competitive participants.
+            </p>
+          </div>
+
+          <!-- UIU Project Showcasing Card -->
+          <div
+            class="bg-white p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
+          >
+            <img
+              src="./images/project-showcasing.jpg"
+              alt="UIU Project Showcasing Award"
+              class="mx-auto rounded-lg mb-4 shadow-lg"
+            />
+            <h5 class="text-xl font-semibold mb-2 text-slate-800">
+              UIU Project Showcasing
+            </h5>
+            <p class="text-gray-600">
+              Runner-up award for innovative project presentation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo Gallery for Awards -->
+      <section id="award-gallery">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+          Award Gallery
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          <a
+            href="https://placehold.co/800x600/14532d/facc15?text=Award+4"
+            target="_blank"
+            class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]"
+          >
+            <img
+              src="https://placehold.co/400x300/14532d/facc15?text=Award+4"
+              alt="Award 4"
+              class="w-full h-full object-cover"
+            />
+          </a>
+
+          <a
+            href="https://placehold.co/800x600/14532d/facc15?text=Award+6"
+            target="_blank"
+            class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]"
+          >
+            <img
+              src="https://placehold.co/400x300/14532d/facc15?text=Award+6"
+              alt="Award 6"
+              class="w-full h-full object-cover"
+            />
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+          Contact Me
+        </h2>
+        <div
+          class="bg-white p-8 md:p-12 rounded-3xl shadow-xl text-center max-w-lg mx-auto transform transition-transform duration-300 hover:scale-[1.01]"
+        >
+          <p class="text-lg mb-6 text-gray-600">
+            I'm always open to new opportunities and collaborations. Feel free
+            to reach out!
+          </p>
+          <div class="flex flex-wrap justify-center gap-4">
+            <a
+              href="mailto:apelmahmudcse01@gmail.com"
+              class="bg-emerald-900 text-white font-medium py-3 px-6 rounded-full shadow-lg hover:bg-emerald-800 transition-colors duration-300"
+              >Email</a
+            >
+            <a
+              href="https://www.linkedin.com/in/yourprofile"
+              target="_blank"
+              class="bg-yellow-500 text-gray-900 font-medium py-3 px-6 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/apl-mhd/"
+              target="_blank"
+              class="bg-gray-800 text-white font-medium py-3 px-6 rounded-full shadow-lg hover:bg-gray-900 transition-colors duration-300"
+              >GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-gray-400 py-8 text-center mt-20">
+      &copy; 2025 Apel Mahmud | DevOps & Backend Portfolio
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+      document
+        .getElementById("menu-btn")
+        .addEventListener("click", function () {
+          document.getElementById("mobile-menu").classList.toggle("hidden");
+        });
+    </script>
+  </body>
+</html>
