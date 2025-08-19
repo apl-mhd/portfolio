@@ -19,22 +19,22 @@
         scroll-behavior: smooth;
       }
 
-      /* Custom scrollbar for a better feel */
+      /* Custom scrollbar for a better feel in dark mode */
       ::-webkit-scrollbar {
         width: 8px;
       }
 
       ::-webkit-scrollbar-track {
-        background: #e5e7eb; /* Gray-200 */
+        background: #1f2937; /* Gray-800 */
       }
 
       ::-webkit-scrollbar-thumb {
-        background: #9ca3af; /* Gray-400 */
+        background: #4b5563; /* Gray-600 */
         border-radius: 4px;
       }
     </style>
   </head>
-  <body class="bg-gray-100 text-gray-800">
+  <body class="bg-gray-900 text-gray-200">
     <!-- Header Section -->
     <header
       id="home"
@@ -47,7 +47,7 @@
           Apel Mahmud
         </h1>
         <p class="text-lg sm:text-xl font-light mb-1 text-yellow-300">
-          DevOps & Backend Engineer
+          DevOps & Backend Enthusiast
         </p>
         <div
           class="flex flex-col md:flex-row justify-center items-center md:space-x-4 space-y-2 md:space-y-0 mt-4 text-gray-300 text-sm md:text-base"
@@ -55,6 +55,13 @@
           <p>Email: apelmahmudcse01@gmail.com</p>
           <span class="hidden md:inline-block">|</span>
           <p>Phone: +8801710453438</p>
+          <span class="hidden md:inline-block">|</span>
+          <a
+            href="https://www.linkedin.com/in/md-apel-mahmud-620b12198/"
+            target="_blank"
+            class="text-gray-300 hover:text-white transition-colors"
+            >LinkedIn</a
+          >
           <span class="hidden md:inline-block">|</span>
           <a
             href="https://github.com/apl-mhd/"
@@ -67,33 +74,33 @@
     </header>
 
     <!-- Navigation Bar -->
-    <nav class="sticky top-0 z-50 bg-white shadow-md py-4">
+    <nav class="sticky top-0 z-50 bg-gray-800 shadow-md py-4">
       <div class="container mx-auto px-6 flex justify-center items-center">
         <!-- Nav links for desktop -->
         <div class="hidden md:flex space-x-8">
           <a
             href="#about"
-            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            class="text-gray-300 hover:text-yellow-500 transition-colors"
             >About</a
           >
           <a
             href="#education"
-            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            class="text-gray-300 hover:text-yellow-500 transition-colors"
             >Education</a
           >
           <a
             href="#projects"
-            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            class="text-gray-300 hover:text-yellow-500 transition-colors"
             >Projects</a
           >
           <a
             href="#achievements"
-            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            class="text-gray-300 hover:text-yellow-500 transition-colors"
             >Achievements</a
           >
           <a
             href="#contact"
-            class="text-gray-600 hover:text-yellow-500 transition-colors"
+            class="text-gray-300 hover:text-yellow-500 transition-colors"
             >Contact</a
           >
         </div>
@@ -101,7 +108,7 @@
         <!-- Hamburger menu for mobile -->
         <button id="menu-btn" class="md:hidden focus:outline-none">
           <svg
-            class="w-6 h-6 text-gray-600"
+            class="w-6 h-6 text-gray-300"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -120,31 +127,31 @@
       <!-- Mobile menu -->
       <div
         id="mobile-menu"
-        class="hidden md:hidden bg-white mt-4 mx-6 rounded-lg shadow-md py-4"
+        class="hidden md:hidden bg-gray-800 mt-4 mx-6 rounded-lg shadow-md py-4"
       >
         <a
           href="#about"
-          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          class="block py-2 px-4 text-gray-200 hover:bg-gray-700 rounded-md"
           >About</a
         >
         <a
           href="#education"
-          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          class="block py-2 px-4 text-gray-200 hover:bg-gray-700 rounded-md"
           >Education</a
         >
         <a
           href="#projects"
-          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          class="block py-2 px-4 text-gray-200 hover:bg-gray-700 rounded-md"
           >Projects</a
         >
         <a
           href="#achievements"
-          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          class="block py-2 px-4 text-gray-200 hover:bg-gray-700 rounded-md"
           >Achievements</a
         >
         <a
           href="#contact"
-          class="block py-2 px-4 text-gray-800 hover:bg-gray-100 rounded-md"
+          class="block py-2 px-4 text-gray-200 hover:bg-gray-700 rounded-md"
           >Contact</a
         >
       </div>
@@ -155,13 +162,13 @@
       <!-- About Section -->
       <section
         id="about"
-        class="bg-white p-8 md:p-12 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01]"
+        class="bg-gray-800 p-8 md:p-12 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01]"
       >
-        <h2 class="text-3xl font-bold text-center mb-6 text-emerald-900">
+        <h2 class="text-3xl font-bold text-center mb-6 text-emerald-500">
           About Myself
         </h2>
         <p
-          class="text-center max-w-2xl mx-auto text-lg leading-relaxed text-gray-600"
+          class="text-center max-w-2xl mx-auto text-lg leading-relaxed text-gray-300"
         >
           Hello! My name is Apel Mahmud. I am a CSE graduate from United
           International University and a tech-savvy individual who loves Python,
@@ -173,21 +180,21 @@
 
       <!-- Projects Section -->
       <section id="projects">
-        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-500">
           Projects & Deployments
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
           <!-- Edu Hub Card -->
           <div
-            class="bg-white p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
+            class="bg-gray-800 p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
           >
             <div>
-              <h5 class="text-xl font-semibold mb-2 text-slate-800">Edu Hub</h5>
-              <p class="text-gray-600 mb-4">
+              <h5 class="text-xl font-semibold mb-2 text-slate-200">Edu Hub</h5>
+              <p class="text-gray-300 mb-4">
                 A student management system. Dockerized this app and deployed on
                 AWS. Implemented CI/CD pipeline.
               </p>
-              <p class="text-sm font-medium text-gray-500">
+              <p class="text-sm font-medium text-gray-400">
                 <strong>Tech Stack:</strong> Django, Vue.js
               </p>
             </div>
@@ -195,33 +202,59 @@
               <a
                 href="http://3.89.205.102:3000"
                 target="_blank"
-                class="bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
+                class="flex items-center gap-2 bg-yellow-500 text-gray-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
               >
-                AWS live link
+                <!-- SVG for AWS Live Link (Cloud Icon) -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-5 h-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"
+                  />
+                </svg>
+                <span>AWS live link</span>
               </a>
               <a
                 href="https://github.com/apl-mhd/edu-hub"
                 target="_blank"
-                class="bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
+                class="flex items-center gap-2 bg-yellow-500 text-gray-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300 text-center"
               >
-                GitHub Repo
+                <!-- SVG for GitHub Repo -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-5 h-5"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.256.82-.577 0-.285-.011-1.04-.016-2.043-3.328.72-4.02-1.609-4.02-1.609-.544-1.381-1.327-1.749-1.327-1.749-1.087-.745.083-.73.083-.73 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.492.997.108-.775.419-1.305.762-1.609-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.236-3.22-.124-.303-.535-1.52.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.008-.404 1.025.005 2.051.138 3.008.404 2.291-1.552 3.297-1.23 3.297-1.23.652 1.655.241 2.873.118 3.176.771.84 1.236 1.91 1.236 3.22 0 4.613-2.802 5.625-5.475 5.922.42.364.811 1.05.811 2.115 0 1.53-.015 2.756-.015 3.132 0 .323.219.69.825.576C20.565 21.792 24 17.29 24 12c0-6.627-5.373-12-12-12z"
+                  />
+                </svg>
+                <span>GitHub Repo</span>
               </a>
             </div>
           </div>
 
           <!-- Problem Solving Card (New) -->
           <div
-            class="bg-white p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
+            class="bg-gray-800 p-8 rounded-3xl shadow-xl flex flex-col justify-between transform transition-transform duration-300 hover:scale-[1.01]"
           >
             <div>
-              <h5 class="text-xl font-semibold mb-2 text-slate-800">
+              <h5 class="text-xl font-semibold mb-2 text-slate-200">
                 Problem Solving
               </h5>
-              <p class="text-gray-600 mb-4">
+              <p class="text-gray-300 mb-4">
                 A collection of problem-solving solutions in various programming
                 languages.
               </p>
-              <p class="text-sm font-medium text-gray-500">
+              <p class="text-sm font-medium text-gray-400">
                 <strong>Tech Stack:</strong> Python, C++, Data Structures &
                 Algorithms
               </p>
@@ -229,7 +262,7 @@
             <a
               href="https://github.com/apl-mhd/problemSolving/"
               target="_blank"
-              class="mt-6 inline-block text-center bg-yellow-500 text-slate-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300"
+              class="mt-6 inline-block text-center bg-yellow-500 text-gray-900 font-medium py-2 px-4 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300"
             >
               View GitHub
             </a>
@@ -239,40 +272,40 @@
 
       <!-- Achievements Section -->
       <section id="achievements">
-        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
+        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-500">
           Achievements
         </h2>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
           <!-- UIU Programming Contest Card -->
           <div
-            class="bg-white p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
+            class="bg-gray-800 p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
           >
             <img
               src="./images/programming-contest.jpg"
               alt="UIU Inter-University Programming Contest Award"
               class="mx-auto rounded-lg mb-4 shadow-lg"
             />
-            <h5 class="text-xl font-semibold mb-2 text-slate-800">
+            <h5 class="text-xl font-semibold mb-2 text-slate-200">
               UIU Inter-University Programming Contest
             </h5>
-            <p class="text-gray-600">
+            <p class="text-gray-300">
               Secured 4th place among competitive participants.
             </p>
           </div>
 
           <!-- UIU Project Showcasing Card -->
           <div
-            class="bg-white p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
+            class="bg-gray-800 p-8 rounded-3xl shadow-xl transform transition-transform duration-300 hover:scale-[1.01] text-center"
           >
             <img
               src="./images/project-showcasing.jpg"
               alt="UIU Project Showcasing Award"
               class="mx-auto rounded-lg mb-4 shadow-lg"
             />
-            <h5 class="text-xl font-semibold mb-2 text-slate-800">
+            <h5 class="text-xl font-semibold mb-2 text-slate-200">
               UIU Project Showcasing
             </h5>
-            <p class="text-gray-600">
+            <p class="text-gray-300">
               Runner-up award for innovative project presentation.
             </p>
           </div>
@@ -280,70 +313,31 @@
       </section>
 
       <!-- Photo Gallery for Awards -->
-      <section id="award-gallery">
-        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
-          Award Gallery
-        </h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-          <a
-            href="https://placehold.co/800x600/14532d/facc15?text=Award+4"
-            target="_blank"
-            class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]"
-          >
-            <img
-              src="https://placehold.co/400x300/14532d/facc15?text=Award+4"
-              alt="Award 4"
-              class="w-full h-full object-cover"
-            />
-          </a>
-
-          <a
-            href="https://placehold.co/800x600/14532d/facc15?text=Award+6"
-            target="_blank"
-            class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]"
-          >
-            <img
-              src="https://placehold.co/400x300/14532d/facc15?text=Award+6"
-              alt="Award 6"
-              class="w-full h-full object-cover"
-            />
-          </a>
-        </div>
-      </section>
+      <!-- <section id="award-gallery">
+            <h2 class="text-3xl font-bold text-center mb-8 text-emerald-500">Award Gallery</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+1" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+1" alt="Award 1" class="w-full h-full object-cover">
+                </a>
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+2" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+2" alt="Award 2" class="w-full h-full object-cover">
+                </a>
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+3" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+3" alt="Award 3" class="w-full h-full object-cover">
+                </a>
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+4" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+4" alt="Award 4" class="w-full h-full object-cover">
+                </a>
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+5" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+5" alt="Award 5" class="w-full h-full object-cover">
+                </a>
+                <a href="https://placehold.co/800x600/14532d/facc15?text=Award+6" target="_blank" class="block w-full h-full overflow-hidden rounded-xl shadow-lg transform transition-transform duration-300 hover:scale-[1.02]">
+                    <img src="https://placehold.co/400x300/14532d/facc15?text=Award+6" alt="Award 6" class="w-full h-full object-cover">
+                </a>
+            </div>
+        </section> -->
 
       <!-- Contact Section -->
-      <section id="contact">
-        <h2 class="text-3xl font-bold text-center mb-8 text-emerald-900">
-          Contact Me
-        </h2>
-        <div
-          class="bg-white p-8 md:p-12 rounded-3xl shadow-xl text-center max-w-lg mx-auto transform transition-transform duration-300 hover:scale-[1.01]"
-        >
-          <p class="text-lg mb-6 text-gray-600">
-            I'm always open to new opportunities and collaborations. Feel free
-            to reach out!
-          </p>
-          <div class="flex flex-wrap justify-center gap-4">
-            <a
-              href="mailto:apelmahmudcse01@gmail.com"
-              class="bg-emerald-900 text-white font-medium py-3 px-6 rounded-full shadow-lg hover:bg-emerald-800 transition-colors duration-300"
-              >Email</a
-            >
-            <a
-              href="https://www.linkedin.com/in/yourprofile"
-              target="_blank"
-              class="bg-yellow-500 text-gray-900 font-medium py-3 px-6 rounded-full shadow-lg hover:bg-yellow-600 transition-colors duration-300"
-              >LinkedIn</a
-            >
-            <a
-              href="https://github.com/apl-mhd/"
-              target="_blank"
-              class="bg-gray-800 text-white font-medium py-3 px-6 rounded-full shadow-lg hover:bg-gray-900 transition-colors duration-300"
-              >GitHub</a
-            >
-          </div>
-        </div>
-      </section>
     </main>
 
     <!-- Footer -->
